@@ -1,6 +1,17 @@
-Version 1.6.8
-> Applying an outfit preset to your current player model could cause problems with add-on peds because facial hair was not being overwritten.
-That change has now been reverted. If you want to keep your facial hair when changing outfit presets, hold Shift while scrolling through the presets.
-> Old method of adding cigarette cards via spawning chests has been re-added, as the new method caused issues where the cards did not count toward progression.
-> You can now customize more parts of the trainer and additionally save custom themes as standalone theme files to RampageFiles\Themes
-
+Version 1.6.9
+> Added Untouchable option
+> Added an option to toggle collision avoidance for AI trains
+> Added more options for assigning weapons to specific attachment points
+> Added an option to make spawned objects carriable
+> Added a search feature for the Item Giver
+> Added more items to the Item Giver
+> Added a Mission Rating Editor
+> Added an option to always receive a Gold rating on missions
+> Added a search feature for World States
+> Added an option to manually trigger certain encounters
+> Added Speed Hack (speed up or slow down the entire game)
+> Added Poker Cheat (always gives you a royal flush)
+> Added an option to customize the accent color of trainer elements
+> Removed the automatic enabling of Reload Controls in the Model Changer, as it causes issues when using a mod that properly fixes this
+> Added a patch that allows makeup to be applied to single-player peds when the correct multiplayer assets are loaded incl. mp_overlays.rpf
+> Fixed some typos
